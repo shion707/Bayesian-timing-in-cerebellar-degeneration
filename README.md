@@ -7,8 +7,7 @@ python analysis.py   # behavioural statistics; fig1.png (1d-e), fig2.png (2c-d);
 python model.py      # circuit model fit; fig3.png (3b,c,e), fig4.png (4a,c,d); about 7 minutes (Fig 4d grid)
 ```
 
-The code covers the main behavioural results and the circuit model in Figs 1–4. It does not reproduce Fig 5, the supplementary figures (S1–S6), the SARA correlations or the dual-task experiment.
-
+The code covers the main behavioural results and the circuit model in Figs 1–4. 
 ## Data
 
 `trials.csv`: one row per trial of the main experiment.
