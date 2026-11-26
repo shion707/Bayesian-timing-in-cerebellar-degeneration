@@ -16,7 +16,7 @@ python model.py      # circuit model fit; fig3.png (3b,c,e), fig4.png (4a,c,d); 
 | participant | CD01–CD19 (cerebellar degeneration), MC01–MC19 (matched controls) |
 | trial | trial number in the session (1–400 short prior, 401–800 long prior) |
 | target_ms | sample duration (ms) |
-| produced_ms | reproduced duration (ms); values below 300 or above 2500 ms (late or missed responses, up to 166 s) are excluded by `analysis.py` |
+| produced_ms | reproduced duration (ms); values below 300 or above 2500 ms are excluded by `analysis.py` |
 
 Some sessions were stopped early because of fatigue, so the long-prior block is incomplete for several patients and one control.
 
